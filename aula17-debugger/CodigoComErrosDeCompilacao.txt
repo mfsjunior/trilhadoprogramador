@@ -1,0 +1,23 @@
+// Aula 17 — Parte 1: erros de COMPILAÇÃO.
+// Copie este código para um arquivo ParesImpares.java e tente rodar.
+// O compilador vai apontar a linha de cada erro. São 2 erros de sintaxe.
+
+public class ParesImpares {
+
+    public static void main(String[] args) {
+        int contador = 0;
+        while (contador <= 10) {
+            if (contador % 2 == 0) {
+                System.out.println("Par: " + contador);
+            } else {
+                System.out.println("Ímpar: " + contador)
+            }
+            contador++;
+        }
+        System.out.println("Fim" + contadr);
+    }
+}
+
+// Erros:
+// 1) Falta ; depois do println("Ímpar: " + contador)
+// 2) 'contadr' não existe (erro de digitação): "cannot find symbol"
