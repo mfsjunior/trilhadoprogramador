@@ -1,0 +1,26 @@
+# Arquivos gerados pelo compilador (javac). Eles saem do .java, então não vão para o Git.
+*.class
+
+# Pastas de saída de build das IDEs e ferramentas
+out/
+bin/
+target/
+build/
+
+# Configurações pessoais de cada IDE (cada aluno tem as suas)
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Arquivos que o sistema operacional cria sozinho
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*~
