@@ -51,8 +51,8 @@ Do fork ao pull request:
 
 ```bash
 # 1. No GitHub, clique em Fork neste repositório. Depois:
-git clone https://github.com/SEU-USUARIO/trilha1-logica-java.git
-cd trilha1-logica-java
+git clone https://github.com/SEU-USUARIO/trilhadoprogramador.git
+cd trilhadoprogramador
 
 # 2. Uma branch por desafio
 git checkout -b desafio-aula02

@@ -2,7 +2,7 @@
 
 Estes comandos criam a branch `main` **sem** as resoluções e a branch `resolucoes` **com** elas. Assim os alunos não veem as respostas no histórico da `main`. Rode uma vez só, dentro desta pasta, no Git Bash ou no PowerShell.
 
-1. Crie um repositório **vazio** no GitHub chamado `trilha1-logica-java` (sem README).
+1. Crie um repositório **vazio** no GitHub chamado `trilhadoprogramador` (sem README).
 2. Rode:
 
 ```bash
@@ -16,7 +16,7 @@ git add "aula*/DesafioResolucao.*"
 git commit -m "Resoluções de referência dos desafios"
 
 git checkout main
-git remote add origin https://github.com/SEU-USUARIO/trilha1-logica-java.git
+git remote add origin https://github.com/SEU-USUARIO/trilhadoprogramador.git
 git push -u origin main resolucoes
 ```
 
