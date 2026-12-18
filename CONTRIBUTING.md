@@ -7,8 +7,8 @@ Toda aula termina com um desafio (lista em `DESAFIOS.md`). Você resolve e envia
 1. Clique em **Fork** no topo desta página, para ter uma cópia do repositório na sua conta.
 2. Clone o seu fork:
    ```bash
-   git clone https://github.com/SEU-USUARIO/trilha1-logica-java.git
-   cd trilha1-logica-java
+   git clone https://github.com/SEU-USUARIO/trilhadoprogramador.git
+   cd trilhadoprogramador
    ```
 3. Crie uma branch para o desafio:
    ```bash
